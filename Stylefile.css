@@ -1,0 +1,55 @@
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: lightgray;
+    color: darkblue;
+}
+
+h1 {
+    color: green;
+}
+
+a {
+    text-decoration: underline;
+    color: yellow;
+}
+
+a:hover{
+    color:orangered
+}
+
+ul>li {
+    font-weight: 900;
+    color: purple;
+}
+
+p + nav {
+    background-color: pink;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+ul li:hover {
+    color:aqua
+}
+
+ul li:nth-child(3) {
+    background-color: lightgreen;
+}
+
+p:not(:first-of-type) {
+    color: orangered;
+    text-decoration: underline;
+}
+
+ul li::before {
+    content: "💻";
+}
+
+a::after {
+    content: "🖱️";
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: darkslategray;
+}
